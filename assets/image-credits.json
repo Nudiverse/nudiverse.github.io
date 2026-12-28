@@ -1,0 +1,41 @@
+{
+  "studland": {
+    "file": "studland.jpg",
+    "alt": "National Trust naturist-area sign on Studland Bay beach with dunes and sea beyond",
+    "caption": "Studland Bay naturist beach, photographed in February 2006.",
+    "creator": "peter lloyd",
+    "title": "Studland Bay Naturist Beach",
+    "year": "2006",
+    "source": "https://commons.wikimedia.org/wiki/File:Studland_Bay_Naturist_Beach_-_geograph.org.uk_-_118087.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "width": 640,
+    "height": 480
+  },
+  "montalivet": {
+    "file": "montalivet.jpg",
+    "alt": "Dune-protection fencing and sand at the CHM Montalivet beach in evening light",
+    "caption": "Dunes at CHM Montalivet, photographed in August 2010.",
+    "creator": "Clem Rutter",
+    "title": "Monta Beach Sunset 5033",
+    "year": "2010",
+    "source": "https://commons.wikimedia.org/wiki/File:Monta_Beach_Sunset_5033.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 1280,
+    "height": 960
+  },
+  "euronat": {
+    "file": "euronat.jpg",
+    "alt": "A breaking Atlantic wave viewed from the sea at Euronat naturist beach",
+    "caption": "Euronat’s Atlantic beach, photographed in September 2012.",
+    "creator": "Holger Uwe Schmitt",
+    "title": "Stimmungen an der Französischen Atlantikküste am Strand des FKK-Dorfs Euronat 15",
+    "year": "2012",
+    "source": "https://commons.wikimedia.org/wiki/File:Stimmungen_an_der_Franz%C3%B6sischen_Atlantikk%C3%BCste_am_Strand_des_FKK-Dorfs_Euronat_15.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 1280,
+    "height": 800
+  }
+}
