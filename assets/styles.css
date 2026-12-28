@@ -1472,18 +1472,12 @@ button.text-link{appearance:none;background:transparent;color:var(--ink);border:
 @media(prefers-reduced-motion:reduce){.experience-image img,.collection-tile>picture img{transition:none}.experience-grid>a:hover .experience-image img,.collection-tile:hover>picture img{transform:none}.guide-offer-cover:hover{transform:rotate(3deg)}}
 @media print{.intro-artwork,.journey-banner,.article-artwork,.experience-image,.wellness-category-image{display:none}.page-intro.with-imagery,.page-intro.compact-imagery{display:block;padding:0}}
 
-/* Preserve the faces in landscape crops of portrait campaign artwork. */
-.intro-artwork img[src*="fyn-beach-day"],.experience-image img[src*="fyn-beach-day"],.campaign-credit-image img[src*="fyn-beach-day"]{object-position:50% 30%}
 .sales-artwork{margin-bottom:28px}
 .sales-artwork img{aspect-ratio:5/3}
 .sales-proof h2{font-size:46px}
 @media(max-width:700px){.sales-proof h2{font-size:40px}}
-@media(max-width:700px){.compact-imagery .intro-artwork img[src*="fyn-garden-conversation"]{object-position:50% 20%}}
 
 /* Focal points for the credited archive photographs. */
-.campaign-frame img[src*="fyn-beach-day"]{object-position:50% 40%}
-.intro-artwork img[src*="fyn-garden-conversation"],.experience-image img[src*="fyn-garden-conversation"],.campaign-credit-image img[src*="fyn-garden-conversation"]{object-position:50% 28%}
 .intro-artwork img[src*="fyn-woodland-walk"],.experience-image img[src*="fyn-woodland-walk"]{object-position:50% 60%}
 .campaign-frame figcaption a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .campaign-credit-image figcaption p{font-size:11px;line-height:1.7;margin-top:10px}
-@media(max-width:700px){.compact-imagery .intro-artwork img[src*="fyn-garden-conversation"]{object-position:50% 25%}}
